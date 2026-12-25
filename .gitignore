@@ -1,0 +1,13 @@
+# Local databases and bytecode — never commit these.
+*.db
+*.db-journal
+__pycache__/
+*.pyc
+*.pyo
+# Virtual environments and editor files.
+/.venv/
+venv/
+.idea/
+.vscode/
+*.swp
+.DS_Store

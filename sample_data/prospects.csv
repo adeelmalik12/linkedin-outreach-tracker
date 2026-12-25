@@ -1,0 +1,4 @@
+id,name,role,company,linkedin_url,source,notes,stage,created_at,updated_at
+,Jane Cooper,Head of Marketing,Acme Corp,https://www.linkedin.com/in/jane-cooper-example,LinkedIn search,Fictional sample prospect,new,2026-12-26,2026-12-26
+,Robert Chen,Founder, Northwind Media,https://www.linkedin.com/in/robert-chen-example,Referral,Fictional sample prospect,new,2026-12-26,2026-12-26
+,Maria Santos,Content Lead,Bluebird Studios,https://www.linkedin.com/in/maria-santos-example,Podcast guest list,Fictional sample prospect,new,2026-12-26,2026-12-26
